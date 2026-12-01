@@ -477,6 +477,7 @@
   "gupy:12922654>saude": "2026-11-19T23:41:15.009Z",
   "gupy:12925135>administrativo": "2026-11-23T13:29:27.768Z",
   "gupy:12925135>saude": "2026-11-23T13:29:26.003Z",
+  "gupy:12927332>saude": "2026-12-01T12:00:49.526Z",
   "gupy:12927757>administrativo": "2026-11-24T01:07:50.344Z",
   "gupy:12930654>administrativo": "2026-11-24T01:07:50.344Z",
   "gupy:12931174>administrativo": "2026-11-24T01:07:50.344Z",
@@ -511,6 +512,10 @@
   "gupy:8350671>saude": "2026-11-24T21:24:19.715Z",
   "gupy:8823518>saude": "2026-11-24T01:07:52.087Z",
   "gupy:9152122>saude": "2026-11-24T21:24:19.715Z",
+  "himalayas:https://himalayas.app/companies/mercor/jobs/fitness-data-collector-ai-trainer>ia": "2026-12-01T12:00:53.582Z",
+  "himalayas:https://himalayas.app/companies/mercor/jobs/fitness-data-collector-ai-trainer>internacional": "2026-12-01T12:00:51.749Z",
+  "himalayas:https://himalayas.app/companies/numrah/jobs/machine-learning-engineer>ia": "2026-12-01T12:00:53.582Z",
+  "himalayas:https://himalayas.app/companies/numrah/jobs/machine-learning-engineer>internacional": "2026-12-01T12:00:51.749Z",
   "remoteok:1137701>ia": "2026-11-09T06:55:22.150Z",
   "remoteok:1137701>internacional": "2026-11-09T06:55:23.858Z",
   "remoteok:1137793>ia": "2026-11-14T08:13:11.453Z",
@@ -519,5 +524,6 @@
   "remoteok:1137799>internacional": "2026-11-18T18:29:02.171Z",
   "remoteok:1137805>internacional": "2026-11-21T10:22:35.830Z",
   "remoteok:1137808>ia": "2026-11-21T10:22:34.167Z",
-  "remoteok:1137808>internacional": "2026-11-21T10:22:35.830Z"
+  "remoteok:1137808>internacional": "2026-11-21T10:22:35.830Z",
+  "remotive:2091165>internacional": "2026-12-01T12:00:51.748Z"
 }
